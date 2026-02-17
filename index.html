@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanki Zen Cottage | 梵溪禅舍</title>
+    <style>
+        /* 营造极致宁静的留白空间 */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffffff; /* 必须设为纯白，以消除透明底产生的格子感 */
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            animation: fadeIn 3s ease-in-out; /* 缓慢淡入，增加禅意 */
+        }
+
+        .logo {
+            width: 280px; /* 适中的大小，保持呼吸感 */
+            height: auto;
+            margin-bottom: 40px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .slogan {
+            font-family: 'Optima', 'Candara', 'Noto Serif SC', serif;
+            font-size: 1.1rem;
+            color: #888; /* 浅灰色文字，不夺目 */
+            font-style: italic;
+            letter-spacing: 2px;
+            font-weight: 300;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="logo.png" alt="Vanki Zen Cottage" class="logo">
+        <p class="slogan">Where the mind flows with the stream.</p>
+    </div>
+
+</body>
+</html>
