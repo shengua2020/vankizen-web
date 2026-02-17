@@ -14,7 +14,7 @@
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            background-color: #ffffff; /* 必须设为纯白，以消除透明底产生的格子感 */
+            background-color: #ffffff; /* 纯白背景 */
             overflow: hidden;
         }
 
@@ -23,22 +23,36 @@
             animation: fadeIn 3s ease-in-out; /* 缓慢淡入，增加禅意 */
         }
 
+        /* 核心处理：创建一个圆形的“窗口”，裁掉图片背景可能存在的杂质或格子 */
+        .logo-wrapper {
+            width: 280px;
+            height: 280px;
+            overflow: hidden;
+            border-radius: 50%; /* 强制圆形 */
+            margin: 0 auto 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffffff;
+        }
+
         .logo {
-            width: 280px; /* 适中的大小，保持呼吸感 */
+            /* 适当放大图片确保填满圆形窗口，并完美对齐 */
+            width: 480px; 
             height: auto;
-            margin-bottom: 40px;
             display: block;
-            margin-left: auto;
-            margin-right: auto;
+            /* 这里的混合模式可以进一步消除白色背景色差 */
+            mix-blend-mode: multiply; 
         }
 
         .slogan {
-            font-family: 'Optima', 'Candara', 'Noto Serif SC', serif;
+            font-family: 'PingFang SC', 'Hiragino Sans GB', 'STHeiti', serif;
             font-size: 1.1rem;
-            color: #888; /* 浅灰色文字，不夺目 */
+            color: #888888; /* 雅致的浅灰色 */
             font-style: italic;
             letter-spacing: 2px;
             font-weight: 300;
+            margin: 0;
         }
 
         @keyframes fadeIn {
@@ -50,7 +64,9 @@
 <body>
 
     <div class="container">
-        <img src="logo.png" alt="Vanki Zen Cottage" class="logo">
+        <div class="logo-wrapper">
+            <img src="logo.PNG" alt="Vanki Zen Cottage" class="logo">
+        </div>
         <p class="slogan">Where the mind flows with the stream.</p>
     </div>
 
